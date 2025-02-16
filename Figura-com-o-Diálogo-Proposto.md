@@ -29,3 +29,15 @@ Ele agora pergunta os benefícios de participar:
 
 ![image](https://github.com/user-attachments/assets/36275137-d59a-4c3b-9f8d-f697731c093c)
 
+O usuário agora pergunta qual o prazo para participar:
+
+
+![image](https://github.com/user-attachments/assets/62dff687-7bd5-4bc2-b65d-5e6caddd859f)
+
+Só para ter certeza, ele pede mais informações:
+
+![image](https://github.com/user-attachments/assets/1bf51cea-f79a-4799-bfd9-2b51ff2113c3)
+
+Então após a ajuda, o usuário se despede, encerrando o chat:
+
+![image](https://github.com/user-attachments/assets/9fe6f75c-bd73-4081-bb82-9ae1af989366)
