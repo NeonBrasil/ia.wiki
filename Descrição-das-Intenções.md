@@ -19,14 +19,6 @@ No arquivo Json existem várias intenções de conversa como saudação, despedi
 
 **Descrição: Esta intenção lida com despedidas. Quando o usuário se despede, o chatbot responde com uma mensagem de despedida.**
 
-## Intenção data_prova:
-
-`Padrões: ["Quando sera a prova?", "A prova será em que dia?", "vai ter exame?", "qual a data do exame?", "quando é o teste?", "Qual é a data da prova?", "Quando será o exame?"]`
-
-`Respostas: ["A prova será no dia 26", "O exame está marcado para o dia 26", "A prova será no dia 26 deste mês", "O teste será no dia 26"]`
-
-**Descrição: Esta intenção lida com perguntas sobre a data da prova. O chatbot fornece a data da prova.**
-
 ## Intenção pipe_fapesp:
 
 `Padrões: ["O que é a PIPE?", "Fale sobre a PIPE", "O que é a PIPE FAPESP?", "Informações sobre a PIPE", "Explique a PIPE", "O que significa PIPE?", "Pode me falar sobre a PIPE?", "O que é o programa PIPE?"]`
